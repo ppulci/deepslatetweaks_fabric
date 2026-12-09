@@ -71,6 +71,6 @@ History lesson (from this mod's past): a release once shipped with mixins that w
 
 - Published on CurseForge (project 632466) and Modrinth (project `Jc0FvX5i`); links/badges in `README.md`.
 - **Versioning convention (applies across the NeoForge/Forge/Fabric repos):** `mod_version` tracks CONTENT only and must be identical across every loader and game version shipping that content. Never bump it for a port — game version and loader are carried by the filename (`archivesName` includes `minecraft_version`) and platform metadata. Bump MINOR for new user-facing capability, PATCH for bugfixes, MAJOR for gameplay redesign; a content bump means coordinated releases in all loader repos.
-- Current version: 2.2.0 (self-check startup diagnostics — content parity with the Forge/NeoForge repos' 2.2.0). Shipped here for MC 26.2 on Fabric Loader 0.19.3 (previously MC 26.1.2 — same content, different port).
+- Current version: 2.2.0 (self-check startup diagnostics — content parity with the Forge/NeoForge repos' 2.2.0). Shipped here for MC 26.3 on Fabric Loader 0.19.5 (previously MC 26.2 and 26.1.2 — same content, different ports).
 - Build with `gradlew build`; jar lands in `build/libs/`. Java 25 required (Gradle provisions it via the foojay toolchain resolver).
 - License is All Rights Reserved.
