@@ -37,7 +37,7 @@ Because only block properties are modified, the mod is:
 
 ## Compatibility
 
-- **Minecraft:** 26.3 (on Fabric Loader 0.19.5; see earlier releases for 1.21.x, 26.1.2 and 26.2)
+- **Minecraft:** 26.3 (on Fabric Loader 0.20.1; see earlier releases for 1.21.x, 26.1.2 and 26.2)
 - **Mod loader:** Fabric (this repo is Fabric-only; Forge and NeoForge live in separate repos) — requires [Fabric API](https://modrinth.com/mod/fabric-api)
 
 ## Building from source
